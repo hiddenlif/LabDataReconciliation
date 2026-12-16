@@ -72,4 +72,4 @@ The container runs as an unprivileged user. GitHub Actions uses the same Python 
 
 ## Authorship and use
 
-Prepared for Kalif Shear's scientific Python portfolio with AI-assisted implementation. The code, tests and retained execution results are inspectable. These are new portfolio projects; synthetic and public-data provenance is disclosed above. Code is MIT licensed; any external source data remain subject to their own terms and attribution requirements.
+Prepared for Kalif Shear's scientific Python portfolio. The code, tests and retained execution results are inspectable. These are new portfolio projects; synthetic and public-data provenance is disclosed above. Code is MIT licensed; any external source data remain subject to their own terms and attribution requirements.
