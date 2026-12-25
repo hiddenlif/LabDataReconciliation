@@ -18,7 +18,25 @@ Reconcile conflicting laboratory exports without silently reviving obsolete meas
 
 ## Results
 
-18 source rows resolve to 4 selected, 1 exact duplicate, 1 superseded and 12 quarantined rows. Canonical viability values are S01 = 0.91, S02 = 0.88, S06 = 0.92 and S10 = 0.94. Their mean is 0.9125. The naive approved-row mean is 0.92267 because its population and record weights differ.
+18 source rows resolve to 4 selected, 1 exact duplicate, 1 superseded and 12 quarantined rows. Canonical viability values are S01 = 0.91, S02 = 0.88, S06 = 0.92 and S10 = 0.94.
+
+| Mean | Value | What it averages |
+|---|---:|---|
+| Canonical | 0.9125 | The four selected rows, one per sample |
+| Naive approved-row | 0.92267 | Approved rows before reconciliation, with a different population and record weights |
+
+The two means differ in both inclusion and weighting, so the gap is not a general estimate of bias. Every value is synthetic, and the decisions follow this repository's example policy, not a laboratory SOP.
+
+### Audit trace
+
+Two synthetic rows show how the audit reads:
+
+| Source row | Record | Sample | Decision | Recorded reason |
+|---:|---|---|---|---|
+| 1 | r02 | S01 | selected | latest unique approved valid revision |
+| 11 | r11 | S08 | quarantined | ambiguous latest revision |
+
+Follow either row from the [synthetic export](data/lab_export.csv) (source rows count from 0) to the [row audit](reports/reference/row_audit.csv). Only selected rows reach the [canonical table](reports/reference/canonical.csv).
 
 ## What the tests protect
 
@@ -70,6 +88,6 @@ The container runs as an unprivileged user. GitHub Actions uses the same Python 
 - [Machine-readable reference results](reports/reference/summary.json)
 - [Analysis plan](docs/ANALYSIS_PLAN.json), a local design record rather than an externally registered protocol
 
-## Authorship and use
+## License and data
 
-Prepared for Kalif Shear's scientific Python portfolio. The code, tests and retained execution results are inspectable. These are new portfolio projects; synthetic and public-data provenance is disclosed above. Code is MIT licensed; any external source data remain subject to their own terms and attribution requirements.
+Code is MIT licensed. The supplied export, metadata and golden output are synthetic, as described above. Any external source data remain subject to their own terms and attribution requirements.
