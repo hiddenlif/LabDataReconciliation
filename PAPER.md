@@ -26,7 +26,7 @@ The [second protocol](docs/sensitivity-protocol.md) used a separate generator an
 | Backlog | 55% | 30% | 5% | 5% | 5% |
 | Disputes | 35% | 5% | 45% | 10% | 5% |
 
-Ten seeds (910â€“919) per mix gave 30 paired input sets. Each policy used the same files within each pair. We checked each decision against the assigned condition and latent target, checked row totals and replayed all 90 bundles. The seeded draws describe a controlled simulation. The mix names are hypothetical. We compared policies within each mix and report observed ranges across seeds.
+Ten seeds (910–919) per mix gave 30 paired input sets. Each policy used the same files within each pair. We checked each decision against the assigned condition and latent target, checked row totals and replayed all 90 bundles. The seeded draws describe a controlled simulation. The mix names are hypothetical. We compared policies within each mix and report observed ranges across seeds.
 
 ## Results
 
@@ -46,19 +46,19 @@ Each row summarizes 10,000 invoices. Brackets give the lowest and highest percen
 
 | Mix | Policy | Accepted [coverage %] | Wrong [release error %] | Missed / eligible [miss %] |
 | --- | --- | ---: | ---: | ---: |
-| Routine | Strict | 9,409 [92.4â€“95.0] | 0 [0â€“0] | 388 / 9,797 [2.98â€“5.33] |
-| Routine | Review | 9,609 [94.7â€“96.8] | 0 [0â€“0] | 188 / 9,797 [1.34â€“2.87] |
-| Routine | Latest | 9,704 [96.3â€“97.6] | 49 [0.21â€“0.83] | 142 / 9,797 [0.82â€“2.05] |
-| Backlog | Strict | 5,496 [52.6â€“57.7] | 0 [0â€“0] | 3,997 / 9,493 [38.94â€“44.40] |
-| Backlog | Review | 8,459 [83.1â€“85.9] | 0 [0â€“0] | 1,034 / 9,493 [9.21â€“12.80] |
-| Backlog | Latest | 8,969 [88.1â€“91.3] | 246 [2.01â€“3.70] | 770 / 9,493 [6.99â€“10.49] |
-| Disputes | Strict | 3,428 [32.7â€“36.3] | 0 [0â€“0] | 5,523 / 8,951 [59.89â€“63.26] |
-| Disputes | Review | 3,941 [37.3â€“41.1] | 0 [0â€“0] | 5,010 / 8,951 [54.30â€“58.09] |
-| Disputes | Latest | 8,413 [82.7â€“86.1] | 2,269 [25.33â€“29.39] | 2,807 / 8,951 [29.28â€“33.71] |
+| Routine | Strict | 9,409 [92.4–95.0] | 0 [0–0] | 388 / 9,797 [2.98–5.33] |
+| Routine | Review | 9,609 [94.7–96.8] | 0 [0–0] | 188 / 9,797 [1.34–2.87] |
+| Routine | Latest | 9,704 [96.3–97.6] | 49 [0.21–0.83] | 142 / 9,797 [0.82–2.05] |
+| Backlog | Strict | 5,496 [52.6–57.7] | 0 [0–0] | 3,997 / 9,493 [38.94–44.40] |
+| Backlog | Review | 8,459 [83.1–85.9] | 0 [0–0] | 1,034 / 9,493 [9.21–12.80] |
+| Backlog | Latest | 8,969 [88.1–91.3] | 246 [2.01–3.70] | 770 / 9,493 [6.99–10.49] |
+| Disputes | Strict | 3,428 [32.7–36.3] | 0 [0–0] | 5,523 / 8,951 [59.89–63.26] |
+| Disputes | Review | 3,941 [37.3–41.1] | 0 [0–0] | 5,010 / 8,951 [54.30–58.09] |
+| Disputes | Latest | 8,413 [82.7–86.1] | 2,269 [25.33–29.39] | 2,807 / 8,951 [29.28–33.71] |
 
-Relative to strict, review recovered 13â€“33 correct invoices per 1,000 routine keys, 281â€“312 in backlog and 43â€“65 in disputes. Relative to review, latest recovered another 1â€“8, 20â€“38 and 200â€“240 respectively. Under randomized ID order, 46 of 95 routine ties, 264 of 510 backlog ties and 2,203 of 4,472 dispute ties selected the intended record. The first experiment's zero gain from breaking ties depended on how its distractors were constructed.
+Relative to strict, review recovered 13–33 correct invoices per 1,000 routine keys, 281–312 in backlog and 43–65 in disputes. Relative to review, latest recovered another 1–8, 20–38 and 200–240 respectively. Under randomized ID order, 46 of 95 routine ties, 264 of 510 backlog ties and 2,203 of 4,472 dispute ties selected the intended record. The first experiment's zero gain from breaking ties depended on how its distractors were constructed.
 
-Let T denote the number of disputed invoices and q the probability the first candidate is correct. With two valid candidates, automatic release adds Tq correct records and T(1âˆ’q) incorrect records in expectation relative to holding all ties. The two studies set q to 0 and 0.5 respectively. A higher dispute fraction increases both quantities at q = 0.5. Deciding whether those releases are worthwhile also requires the cost of a wrong selection and the cost of manual review. Neither was measured.
+Let T denote the number of disputed invoices and q the probability the first candidate is correct. With two valid candidates, automatic release adds Tq correct records and T(1−q) incorrect records in expectation relative to holding all ties. The two studies set q to 0 and 0.5 respectively. A higher dispute fraction increases both quantities at q = 0.5. Deciding whether those releases are worthwhile also requires the cost of a wrong selection and the cost of manual review. Neither was measured.
 
 ### Repeated resource measurements
 
