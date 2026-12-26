@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Ledger Explorer: Lab Data Reconciliation</title>
+<meta name="description" content="Compare reconciliation policies on a synthetic invoice example and trace each outcome to its source rows.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<script>
+(function () {
+  var saved = null;
+  try { saved = localStorage.getItem("ledger-theme"); } catch (e) { /* storage unavailable */ }
+  var dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  document.documentElement.dataset.theme = dark ? "dark" : "light";
+})();
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="masthead">
+  <div class="bar">
+    <p class="mark">
+      <svg viewBox="0 0 32 32" width="24" height="24" aria-hidden="true" focusable="false"><path d="M3 6.5h6L18.5 16H29M3 25.5h6L18.5 16"/></svg>
+      <span>Data integrity</span>
+    </p>
+    <nav aria-label="Page">
+      <a href="#outcomes">Outcomes</a>
+      <a href="#compare">Compare</a>
+      <a href="#use">Use</a>
+    </nav>
+    <button type="button" id="theme" class="quiet-button" aria-pressed="false">Dark mode</button>
+  </div>
+  <div class="opening">
+    <div>
+      <h1>Ledger Explorer</h1>
+      <p class="lede">Compare the rules that settle conflicting invoice exports. Open any entity to read its outcome, the reason and every source row behind it.</p>
+      <p class="sample"><strong>Synthetic administrative data.</strong> Every key, record and amount is generated. All amounts are in US dollars (USD).</p>
+    </div>
+    <svg class="plate" viewBox="0 0 640 296" role="img" aria-label="Schematic of two ledgers that start at different heights and line up at one shared record.">
+      <g class="page"><rect x="20" y="20" width="264" height="192"/><rect x="356" y="84" width="264" height="192"/></g>
+      <path class="margin" d="M52 20V212M56 20V212M388 84V276M392 84V276"/>
+      <path class="rule" d="M20 52H284M20 84H284M20 116H284M224 20V212M356 116H620M356 212H620M356 244H620M560 84V276"/>
+      <path class="entry" d="M68 36H92M98 36H146M152 36H170M68 68H112M118 68H132M138 68H198M68 100H84M90 100H142M148 100H176M68 132H120M126 132H186M68 196H98M104 196H154M160 196H180M404 100H440M446 100H470M476 100H524M404 132H420M426 132H488M404 196H456M462 196H502M508 196H532M404 228H430M436 228H498M404 260H444M450 260H470M476 260H516"/>
+      <path class="entry" d="M238 29V43M246 29V43M238 61V75M238 93V107M246 93V107M254 93V107M238 125V139M246 125V139M574 93V107M582 93V107M590 93V107M574 125V139M574 189V203M582 189V203M574 221V235M574 253V267M582 253V267M590 253V267"/>
+      <path class="box" d="M32 32h8v8h-8zM32 64h8v8h-8zM32 96h8v8h-8zM32 128h8v8h-8zM32 192h8v8h-8zM368 96h8v8h-8zM368 128h8v8h-8zM368 192h8v8h-8zM368 224h8v8h-8zM368 256h8v8h-8z"/>
+      <rect class="band" x="20" y="148" width="600" height="32"/>
+      <path class="join" d="M20 148H620M20 180H620"/>
+      <path class="gem" d="M36 156l8 8-8 8-8-8zM372 156l8 8-8 8-8-8z"/>
+      <path class="strong" d="M68 164H108M114 164H144M150 164H164M170 164H198M404 164H444M450 164H480M486 164H500M506 164H534M238 156V172M246 156V172M254 156V172M262 156V172M574 156V172M582 156V172M590 156V172"/>
+      <path class="ring" d="M553 150c13-13 48-14 57 4 8 17-10 29-31 28-22-1-36-13-28-27 4-7 14-11 26-12"/>
+    </svg>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <noscript><section class="problem"><h2>JavaScript is off</h2><p>This page builds its ledger in the browser. Turn on JavaScript for this local file to view the example.</p></section></noscript>
+
+  <section id="problem" class="problem" role="alert" hidden></section>
+
+  <div id="app" hidden>
+    <div id="notices" class="notices" hidden></div>
+
+    <section id="outcomes" aria-labelledby="outcomes-title">
+      <div class="section-head">
+        <h2 id="outcomes-title">Outcomes by policy</h2>
+        <p>Each upright mark is one entity in the same order on every line. A tall mark is accepted. A short mark is quarantined.</p>
+      </div>
+      <table class="tally" role="table">
+        <caption class="sr">Summary measures for each policy</caption>
+        <thead role="rowgroup"><tr role="row">
+          <th role="columnheader" scope="col">Policy</th>
+          <th role="columnheader" scope="col">Entities in order</th>
+          <th role="columnheader" scope="col" class="num">Source rows</th>
+          <th role="columnheader" scope="col" class="num">Entities</th>
+          <th role="columnheader" scope="col" class="num">Accepted</th>
+          <th role="columnheader" scope="col" class="num">Quarantined</th>
+          <th role="columnheader" scope="col" class="num">Accepted total, USD</th>
+        </tr></thead>
+        <tbody id="tally-body" role="rowgroup"></tbody>
+      </table>
+    </section>
+
+    <section id="compare" aria-labelledby="compare-title">
+      <div class="section-head">
+        <h2 id="compare-title">Compare the ledgers</h2>
+        <p>A change means a different status, selected record, amount or reason.</p>
+      </div>
+
+      <div class="controls" role="group" aria-label="Ledger filters">
+        <div class="field">
+          <label for="base">Left policy</label>
+          <select id="base"></select>
+        </div>
+        <div class="field">
+          <label for="other">Right policy</label>
+          <select id="other"></select>
+        </div>
+        <div class="field grow">
+          <label for="query">Find a key</label>
+          <input id="query" type="search" autocomplete="off" spellcheck="false">
+        </div>
+        <fieldset class="field views">
+          <legend>Show</legend>
+          <div class="segments">
+            <label><input type="radio" name="view" value="all" checked><span>All <b id="count-all"></b></span></label>
+            <label><input type="radio" name="view" value="quarantined"><span>Quarantined <b id="count-quarantined"></b></span></label>
+            <label><input type="radio" name="view" value="changed"><span>Changed <b id="count-changed"></b></span></label>
+          </div>
+        </fieldset>
+      </div>
+
+      <div class="workspace">
+        <div class="ledger-column">
+          <p id="ledger-status" class="status" role="status"></p>
+          <table class="ledger" id="ledger" role="table">
+            <caption class="sr">Outcomes for each entity under two policies. Choose a key to open its source rows.</caption>
+            <thead role="rowgroup"><tr role="row">
+              <th role="columnheader" scope="col">Key</th>
+              <th role="columnheader" scope="col" id="head-base"></th>
+              <th role="columnheader" scope="col">Change</th>
+              <th role="columnheader" scope="col" id="head-other"></th>
+            </tr></thead>
+            <tbody id="ledger-body" role="rowgroup"></tbody>
+          </table>
+          <div id="ledger-empty" class="empty" hidden>
+            <p id="empty-text"></p>
+            <button type="button" id="clear">Clear filters</button>
+          </div>
+          <button type="button" id="more" hidden>Show more entities</button>
+        </div>
+        <section id="detail" class="detail" aria-labelledby="detail-title"></section>
+      </div>
+    </section>
+  </div>
+
+  <section id="use" class="use" aria-labelledby="use-title">
+    <h2 id="use-title">Using this page</h2>
+    <ol>
+      <li><strong>Choose two policies.</strong> The ledger shows their outcomes side by side.</li>
+      <li><strong>Narrow the list.</strong> Type part of a key, or show only quarantined or changed entities. Quarantined includes entities held by either policy.</li>
+      <li><strong>Open a key.</strong> The record panel lists the outcome under every policy, then each source row with its file, line and disposition.</li>
+      <li><strong>Keep a receipt.</strong> Download the open record as JSON, or print the page for a paper copy.</li>
+    </ol>
+    <p>In the ledger, the Up, Down, Home and End keys move between entities. Enter opens the focused one.</p>
+    <p>The page reads local files stored beside it. Filters and downloads run in your browser.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Lab Data Reconciliation</p>
+  <p>Synthetic administrative example, USD</p>
+</footer>
+<p id="announce" class="sr" role="status"></p>
+
+<script src="example.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

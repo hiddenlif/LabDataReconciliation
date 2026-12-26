@@ -1,3 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "invoice-reconciliation"
+version = "1.0.0"
+description = "Reconcile paired administrative exports with source-level evidence"
+requires-python = ">=3.11"
+
+[project.scripts]
+invoice-reconcile = "reconciliation.__main__:main"
+
+[tool.setuptools]
+packages = ["reconciliation"]
+
 [tool.pytest.ini_options]
 pythonpath = ["."]
 testpaths = ["tests"]

@@ -1,0 +1,835 @@
+{
+  "protocol_sha256": "85bfbc98d998133e12cabf6aca490f9c727ddf3dec6232eccddc5c543aebc128",
+  "python": "3.12.10",
+  "platform": "Windows",
+  "pairs": [
+    {
+      "mix": "routine",
+      "seed": 910,
+      "rows": 3288,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 946,
+          "errors": 0,
+          "eligible": 985,
+          "missed": 39
+        },
+        "review": {
+          "accepted": 968,
+          "errors": 0,
+          "eligible": 985,
+          "missed": 17
+        },
+        "latest": {
+          "accepted": 975,
+          "errors": 3,
+          "eligible": 985,
+          "missed": 13
+        }
+      }
+    },
+    {
+      "mix": "routine",
+      "seed": 911,
+      "rows": 3360,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 948,
+          "errors": 0,
+          "eligible": 985,
+          "missed": 37
+        },
+        "review": {
+          "accepted": 966,
+          "errors": 0,
+          "eligible": 985,
+          "missed": 19
+        },
+        "latest": {
+          "accepted": 976,
+          "errors": 5,
+          "eligible": 985,
+          "missed": 14
+        }
+      }
+    },
+    {
+      "mix": "routine",
+      "seed": 912,
+      "rows": 3265,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 944,
+          "errors": 0,
+          "eligible": 973,
+          "missed": 29
+        },
+        "review": {
+          "accepted": 960,
+          "errors": 0,
+          "eligible": 973,
+          "missed": 13
+        },
+        "latest": {
+          "accepted": 967,
+          "errors": 2,
+          "eligible": 973,
+          "missed": 8
+        }
+      }
+    },
+    {
+      "mix": "routine",
+      "seed": 913,
+      "rows": 3271,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 941,
+          "errors": 0,
+          "eligible": 976,
+          "missed": 35
+        },
+        "review": {
+          "accepted": 958,
+          "errors": 0,
+          "eligible": 976,
+          "missed": 18
+        },
+        "latest": {
+          "accepted": 964,
+          "errors": 5,
+          "eligible": 976,
+          "missed": 17
+        }
+      }
+    },
+    {
+      "mix": "routine",
+      "seed": 914,
+      "rows": 3277,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 924,
+          "errors": 0,
+          "eligible": 976,
+          "missed": 52
+        },
+        "review": {
+          "accepted": 957,
+          "errors": 0,
+          "eligible": 976,
+          "missed": 19
+        },
+        "latest": {
+          "accepted": 970,
+          "errors": 8,
+          "eligible": 976,
+          "missed": 14
+        }
+      }
+    },
+    {
+      "mix": "routine",
+      "seed": 915,
+      "rows": 3275,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 950,
+          "errors": 0,
+          "eligible": 986,
+          "missed": 36
+        },
+        "review": {
+          "accepted": 963,
+          "errors": 0,
+          "eligible": 986,
+          "missed": 23
+        },
+        "latest": {
+          "accepted": 974,
+          "errors": 6,
+          "eligible": 986,
+          "missed": 18
+        }
+      }
+    },
+    {
+      "mix": "routine",
+      "seed": 916,
+      "rows": 3352,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 947,
+          "errors": 0,
+          "eligible": 980,
+          "missed": 33
+        },
+        "review": {
+          "accepted": 965,
+          "errors": 0,
+          "eligible": 980,
+          "missed": 15
+        },
+        "latest": {
+          "accepted": 973,
+          "errors": 4,
+          "eligible": 980,
+          "missed": 11
+        }
+      }
+    },
+    {
+      "mix": "routine",
+      "seed": 917,
+      "rows": 3264,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 927,
+          "errors": 0,
+          "eligible": 975,
+          "missed": 48
+        },
+        "review": {
+          "accepted": 947,
+          "errors": 0,
+          "eligible": 975,
+          "missed": 28
+        },
+        "latest": {
+          "accepted": 963,
+          "errors": 8,
+          "eligible": 975,
+          "missed": 20
+        }
+      }
+    },
+    {
+      "mix": "routine",
+      "seed": 918,
+      "rows": 3257,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 947,
+          "errors": 0,
+          "eligible": 982,
+          "missed": 35
+        },
+        "review": {
+          "accepted": 964,
+          "errors": 0,
+          "eligible": 982,
+          "missed": 18
+        },
+        "latest": {
+          "accepted": 972,
+          "errors": 3,
+          "eligible": 982,
+          "missed": 13
+        }
+      }
+    },
+    {
+      "mix": "routine",
+      "seed": 919,
+      "rows": 3258,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 935,
+          "errors": 0,
+          "eligible": 979,
+          "missed": 44
+        },
+        "review": {
+          "accepted": 961,
+          "errors": 0,
+          "eligible": 979,
+          "missed": 18
+        },
+        "latest": {
+          "accepted": 970,
+          "errors": 5,
+          "eligible": 979,
+          "missed": 14
+        }
+      }
+    },
+    {
+      "mix": "backlog",
+      "seed": 910,
+      "rows": 3484,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 571,
+          "errors": 0,
+          "eligible": 946,
+          "missed": 375
+        },
+        "review": {
+          "accepted": 857,
+          "errors": 0,
+          "eligible": 946,
+          "missed": 89
+        },
+        "latest": {
+          "accepted": 902,
+          "errors": 25,
+          "eligible": 946,
+          "missed": 69
+        }
+      }
+    },
+    {
+      "mix": "backlog",
+      "seed": 911,
+      "rows": 3533,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 577,
+          "errors": 0,
+          "eligible": 945,
+          "missed": 368
+        },
+        "review": {
+          "accepted": 858,
+          "errors": 0,
+          "eligible": 945,
+          "missed": 87
+        },
+        "latest": {
+          "accepted": 896,
+          "errors": 18,
+          "eligible": 945,
+          "missed": 67
+        }
+      }
+    },
+    {
+      "mix": "backlog",
+      "seed": 912,
+      "rows": 3547,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 569,
+          "errors": 0,
+          "eligible": 955,
+          "missed": 386
+        },
+        "review": {
+          "accepted": 851,
+          "errors": 0,
+          "eligible": 955,
+          "missed": 104
+        },
+        "latest": {
+          "accepted": 911,
+          "errors": 25,
+          "eligible": 955,
+          "missed": 69
+        }
+      }
+    },
+    {
+      "mix": "backlog",
+      "seed": 913,
+      "rows": 3446,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 526,
+          "errors": 0,
+          "eligible": 946,
+          "missed": 420
+        },
+        "review": {
+          "accepted": 832,
+          "errors": 0,
+          "eligible": 946,
+          "missed": 114
+        },
+        "latest": {
+          "accepted": 890,
+          "errors": 23,
+          "eligible": 946,
+          "missed": 79
+        }
+      }
+    },
+    {
+      "mix": "backlog",
+      "seed": 914,
+      "rows": 3467,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 530,
+          "errors": 0,
+          "eligible": 948,
+          "missed": 418
+        },
+        "review": {
+          "accepted": 831,
+          "errors": 0,
+          "eligible": 948,
+          "missed": 117
+        },
+        "latest": {
+          "accepted": 892,
+          "errors": 33,
+          "eligible": 948,
+          "missed": 89
+        }
+      }
+    },
+    {
+      "mix": "backlog",
+      "seed": 915,
+      "rows": 3490,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 540,
+          "errors": 0,
+          "eligible": 947,
+          "missed": 407
+        },
+        "review": {
+          "accepted": 852,
+          "errors": 0,
+          "eligible": 947,
+          "missed": 95
+        },
+        "latest": {
+          "accepted": 896,
+          "errors": 22,
+          "eligible": 947,
+          "missed": 73
+        }
+      }
+    },
+    {
+      "mix": "backlog",
+      "seed": 916,
+      "rows": 3661,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 545,
+          "errors": 0,
+          "eligible": 958,
+          "missed": 413
+        },
+        "review": {
+          "accepted": 853,
+          "errors": 0,
+          "eligible": 958,
+          "missed": 105
+        },
+        "latest": {
+          "accepted": 913,
+          "errors": 22,
+          "eligible": 958,
+          "missed": 67
+        }
+      }
+    },
+    {
+      "mix": "backlog",
+      "seed": 917,
+      "rows": 3490,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 539,
+          "errors": 0,
+          "eligible": 953,
+          "missed": 414
+        },
+        "review": {
+          "accepted": 831,
+          "errors": 0,
+          "eligible": 953,
+          "missed": 122
+        },
+        "latest": {
+          "accepted": 881,
+          "errors": 28,
+          "eligible": 953,
+          "missed": 100
+        }
+      }
+    },
+    {
+      "mix": "backlog",
+      "seed": 918,
+      "rows": 3541,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 552,
+          "errors": 0,
+          "eligible": 942,
+          "missed": 390
+        },
+        "review": {
+          "accepted": 835,
+          "errors": 0,
+          "eligible": 942,
+          "missed": 107
+        },
+        "latest": {
+          "accepted": 886,
+          "errors": 27,
+          "eligible": 942,
+          "missed": 83
+        }
+      }
+    },
+    {
+      "mix": "backlog",
+      "seed": 919,
+      "rows": 3429,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 547,
+          "errors": 0,
+          "eligible": 953,
+          "missed": 406
+        },
+        "review": {
+          "accepted": 859,
+          "errors": 0,
+          "eligible": 953,
+          "missed": 94
+        },
+        "latest": {
+          "accepted": 902,
+          "errors": 23,
+          "eligible": 953,
+          "missed": 74
+        }
+      }
+    },
+    {
+      "mix": "disputes",
+      "seed": 910,
+      "rows": 3784,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 332,
+          "errors": 0,
+          "eligible": 899,
+          "missed": 567
+        },
+        "review": {
+          "accepted": 382,
+          "errors": 0,
+          "eligible": 899,
+          "missed": 517
+        },
+        "latest": {
+          "accepted": 836,
+          "errors": 225,
+          "eligible": 899,
+          "missed": 288
+        }
+      }
+    },
+    {
+      "mix": "disputes",
+      "seed": 911,
+      "rows": 3800,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 353,
+          "errors": 0,
+          "eligible": 907,
+          "missed": 554
+        },
+        "review": {
+          "accepted": 402,
+          "errors": 0,
+          "eligible": 907,
+          "missed": 505
+        },
+        "latest": {
+          "accepted": 861,
+          "errors": 236,
+          "eligible": 907,
+          "missed": 282
+        }
+      }
+    },
+    {
+      "mix": "disputes",
+      "seed": 912,
+      "rows": 3742,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 347,
+          "errors": 0,
+          "eligible": 890,
+          "missed": 543
+        },
+        "review": {
+          "accepted": 392,
+          "errors": 0,
+          "eligible": 890,
+          "missed": 498
+        },
+        "latest": {
+          "accepted": 854,
+          "errors": 251,
+          "eligible": 890,
+          "missed": 287
+        }
+      }
+    },
+    {
+      "mix": "disputes",
+      "seed": 913,
+      "rows": 3746,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 327,
+          "errors": 0,
+          "eligible": 890,
+          "missed": 563
+        },
+        "review": {
+          "accepted": 373,
+          "errors": 0,
+          "eligible": 890,
+          "missed": 517
+        },
+        "latest": {
+          "accepted": 828,
+          "errors": 215,
+          "eligible": 890,
+          "missed": 277
+        }
+      }
+    },
+    {
+      "mix": "disputes",
+      "seed": 914,
+      "rows": 3798,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 344,
+          "errors": 0,
+          "eligible": 895,
+          "missed": 551
+        },
+        "review": {
+          "accepted": 409,
+          "errors": 0,
+          "eligible": 895,
+          "missed": 486
+        },
+        "latest": {
+          "accepted": 836,
+          "errors": 227,
+          "eligible": 895,
+          "missed": 286
+        }
+      }
+    },
+    {
+      "mix": "disputes",
+      "seed": 915,
+      "rows": 3794,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 344,
+          "errors": 0,
+          "eligible": 900,
+          "missed": 556
+        },
+        "review": {
+          "accepted": 401,
+          "errors": 0,
+          "eligible": 900,
+          "missed": 499
+        },
+        "latest": {
+          "accepted": 839,
+          "errors": 216,
+          "eligible": 900,
+          "missed": 277
+        }
+      }
+    },
+    {
+      "mix": "disputes",
+      "seed": 916,
+      "rows": 3743,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 338,
+          "errors": 0,
+          "eligible": 877,
+          "missed": 539
+        },
+        "review": {
+          "accepted": 388,
+          "errors": 0,
+          "eligible": 877,
+          "missed": 489
+        },
+        "latest": {
+          "accepted": 829,
+          "errors": 224,
+          "eligible": 877,
+          "missed": 272
+        }
+      }
+    },
+    {
+      "mix": "disputes",
+      "seed": 917,
+      "rows": 3689,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 363,
+          "errors": 0,
+          "eligible": 905,
+          "missed": 542
+        },
+        "review": {
+          "accepted": 411,
+          "errors": 0,
+          "eligible": 905,
+          "missed": 494
+        },
+        "latest": {
+          "accepted": 858,
+          "errors": 218,
+          "eligible": 905,
+          "missed": 265
+        }
+      }
+    },
+    {
+      "mix": "disputes",
+      "seed": 918,
+      "rows": 3736,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 349,
+          "errors": 0,
+          "eligible": 907,
+          "missed": 558
+        },
+        "review": {
+          "accepted": 409,
+          "errors": 0,
+          "eligible": 907,
+          "missed": 498
+        },
+        "latest": {
+          "accepted": 845,
+          "errors": 214,
+          "eligible": 907,
+          "missed": 276
+        }
+      }
+    },
+    {
+      "mix": "disputes",
+      "seed": 919,
+      "rows": 3699,
+      "keys": 1000,
+      "policies": {
+        "strict": {
+          "accepted": 331,
+          "errors": 0,
+          "eligible": 881,
+          "missed": 550
+        },
+        "review": {
+          "accepted": 374,
+          "errors": 0,
+          "eligible": 881,
+          "missed": 507
+        },
+        "latest": {
+          "accepted": 827,
+          "errors": 243,
+          "eligible": 881,
+          "missed": 297
+        }
+      }
+    }
+  ],
+  "timings": [
+    {
+      "keys": 5000,
+      "repetitions": [
+        {
+          "seconds": 0.21324169996660203,
+          "peak_bytes": 26742784,
+          "rows": 16652,
+          "records_sha256": "1e58584413e1fbca509bea73539a47f4cd4bc16c999fc170cc91ab2b4118d6ee"
+        },
+        {
+          "seconds": 0.21665130008477718,
+          "peak_bytes": 26796032,
+          "rows": 16652,
+          "records_sha256": "1e58584413e1fbca509bea73539a47f4cd4bc16c999fc170cc91ab2b4118d6ee"
+        },
+        {
+          "seconds": 0.20850990002509207,
+          "peak_bytes": 27201536,
+          "rows": 16652,
+          "records_sha256": "1e58584413e1fbca509bea73539a47f4cd4bc16c999fc170cc91ab2b4118d6ee"
+        }
+      ]
+    },
+    {
+      "keys": 50000,
+      "repetitions": [
+        {
+          "seconds": 1.890977600007318,
+          "peak_bytes": 51728384,
+          "rows": 165883,
+          "records_sha256": "8a8ce9e8839bdac976045c59bbde351407cd2be91018c97eb71137678b8a2945"
+        },
+        {
+          "seconds": 2.0199996000155807,
+          "peak_bytes": 51634176,
+          "rows": 165883,
+          "records_sha256": "8a8ce9e8839bdac976045c59bbde351407cd2be91018c97eb71137678b8a2945"
+        },
+        {
+          "seconds": 2.1410818001022562,
+          "peak_bytes": 51720192,
+          "rows": 165883,
+          "records_sha256": "8a8ce9e8839bdac976045c59bbde351407cd2be91018c97eb71137678b8a2945"
+        }
+      ]
+    }
+  ]
+}

@@ -7,6 +7,20 @@
 </picture>
 </h1>
 
+## What does a tie-break cost?
+
+In a simulated dispute-heavy workload, breaking ties by record ID released **2,203 correct invoices and 2,269 incorrect ones** per 10,000 on average beyond the review policy. The risk changed with the workload. Every decision retains its source rows.
+
+**[Read the paper](PAPER.pdf)** · [Text version](PAPER.md) · [Reader files](explorer/index.html) · [Changes](CHANGELOG.md)
+
+**Try it offline.** Extract the full ZIP and open `explorer/index.html` in a browser. Compare policies on a disputed invoice. Follow the winning event back to its source. The [installation guide](docs/admin.md) walks through the command line.
+
+**Verify the result.** From the extracted folder, run `python sensitivity.py --check`.
+
+[Million-row results](reports/admin/benchmark.json) · [Sensitivity plan](docs/sensitivity-protocol.md)
+
+## Original laboratory example
+
 <p align="center"><a href="#results"><b>Results</b></a> · <a href="#run-it"><b>Run</b></a> · <a href="data/"><b>Data</b></a> · <a href="#interpretation-limits"><b>Limits</b></a></p>
 
 **Which result should survive a correction?** This example reconciles conflicting laboratory records while keeping a trace of every source row.

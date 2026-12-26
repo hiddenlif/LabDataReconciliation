@@ -6,3 +6,5 @@ artifacts/
 data/raw/
 .env
 .DS_Store
+build/
+*.egg-info/

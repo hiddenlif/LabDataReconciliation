@@ -1,0 +1,208 @@
+{
+  "protocol_sha256": "398c32437344fa03be08f46951c5cad2c4f9aeb6292f843a1cec4c315a675e48",
+  "seed": 7421,
+  "python": "3.12.10",
+  "os": "Windows",
+  "sqlite": "3.49.1",
+  "runs": [
+    {
+      "policy": "strict",
+      "rows": 400,
+      "entities": 100,
+      "accepted": 30,
+      "quarantined": 70,
+      "seconds": 0.016956300009042025,
+      "peak_bytes": 24109056,
+      "records_sha256": "ee629dc97096d67c184a1fd1fc8e29806d2132544fe047fc0f36bbe926dc2eec",
+      "inputs": {
+        "ledger.csv": "8e36c4b24892093341b74471fa02ced29150dcc913a73ac4406f79c79e348f33",
+        "portal.csv": "865fc9c83cf6f1247c03de7ee4c046f01292fe6ccab0a4ab3bea6db788624387"
+      },
+      "accounted": 400,
+      "coverage": 0.3,
+      "errors": 0,
+      "error_rate": 0.0,
+      "eligible": 90,
+      "missed": 60,
+      "miss_rate": 0.6666666666666666,
+      "completeness": 1.0
+    },
+    {
+      "policy": "review",
+      "rows": 400,
+      "entities": 100,
+      "accepted": 40,
+      "quarantined": 60,
+      "seconds": 0.020231899921782315,
+      "peak_bytes": 24104960,
+      "records_sha256": "985c4d61f9bc8cefae0fd956609d6b955acdb17c50957d09ae1c2cfcc6745725",
+      "inputs": {
+        "ledger.csv": "8e36c4b24892093341b74471fa02ced29150dcc913a73ac4406f79c79e348f33",
+        "portal.csv": "865fc9c83cf6f1247c03de7ee4c046f01292fe6ccab0a4ab3bea6db788624387"
+      },
+      "accounted": 400,
+      "coverage": 0.4,
+      "errors": 0,
+      "error_rate": 0.0,
+      "eligible": 90,
+      "missed": 50,
+      "miss_rate": 0.5555555555555556,
+      "completeness": 1.0
+    },
+    {
+      "policy": "latest",
+      "rows": 400,
+      "entities": 100,
+      "accepted": 60,
+      "quarantined": 40,
+      "seconds": 0.02007600001525134,
+      "peak_bytes": 24141824,
+      "records_sha256": "c39382e65dde4c4f48bf59dc120618052ed630bb8ff77d0ae89466908684a87a",
+      "inputs": {
+        "ledger.csv": "8e36c4b24892093341b74471fa02ced29150dcc913a73ac4406f79c79e348f33",
+        "portal.csv": "865fc9c83cf6f1247c03de7ee4c046f01292fe6ccab0a4ab3bea6db788624387"
+      },
+      "accounted": 400,
+      "coverage": 0.6,
+      "errors": 20,
+      "error_rate": 0.3333333333333333,
+      "eligible": 90,
+      "missed": 50,
+      "miss_rate": 0.5555555555555556,
+      "completeness": 1.0
+    },
+    {
+      "policy": "strict",
+      "rows": 40000,
+      "entities": 10000,
+      "accepted": 3000,
+      "quarantined": 7000,
+      "seconds": 0.34881310001946986,
+      "peak_bytes": 32727040,
+      "records_sha256": "cfcbf17fc1993df46fcecafc622eb38e449f9cdee610a120d5831247d8a5527d",
+      "inputs": {
+        "ledger.csv": "84a5a4c60579eb19744ba2d010bd5ac4ecb0cdae943546c63663ae47f82aa0e1",
+        "portal.csv": "d51a9e15b875cad2afd352dda3856607ee8d81d771b7ac99fac22413fdd127c2"
+      },
+      "accounted": 40000,
+      "coverage": 0.3,
+      "errors": 0,
+      "error_rate": 0.0,
+      "eligible": 9000,
+      "missed": 6000,
+      "miss_rate": 0.6666666666666666,
+      "completeness": 1.0
+    },
+    {
+      "policy": "review",
+      "rows": 40000,
+      "entities": 10000,
+      "accepted": 4000,
+      "quarantined": 6000,
+      "seconds": 0.4331549999769777,
+      "peak_bytes": 32452608,
+      "records_sha256": "f5659ff73dd738ee89c9f9df3abf905fec3dff1a319add468d4e79e21006b551",
+      "inputs": {
+        "ledger.csv": "84a5a4c60579eb19744ba2d010bd5ac4ecb0cdae943546c63663ae47f82aa0e1",
+        "portal.csv": "d51a9e15b875cad2afd352dda3856607ee8d81d771b7ac99fac22413fdd127c2"
+      },
+      "accounted": 40000,
+      "coverage": 0.4,
+      "errors": 0,
+      "error_rate": 0.0,
+      "eligible": 9000,
+      "missed": 5000,
+      "miss_rate": 0.5555555555555556,
+      "completeness": 1.0
+    },
+    {
+      "policy": "latest",
+      "rows": 40000,
+      "entities": 10000,
+      "accepted": 6000,
+      "quarantined": 4000,
+      "seconds": 0.3986723000416532,
+      "peak_bytes": 32776192,
+      "records_sha256": "e12cd961fff7db541d812e1fb82234ff6556098944de0544b12757f9029601c7",
+      "inputs": {
+        "ledger.csv": "84a5a4c60579eb19744ba2d010bd5ac4ecb0cdae943546c63663ae47f82aa0e1",
+        "portal.csv": "d51a9e15b875cad2afd352dda3856607ee8d81d771b7ac99fac22413fdd127c2"
+      },
+      "accounted": 40000,
+      "coverage": 0.6,
+      "errors": 2000,
+      "error_rate": 0.3333333333333333,
+      "eligible": 9000,
+      "missed": 5000,
+      "miss_rate": 0.5555555555555556,
+      "completeness": 1.0
+    },
+    {
+      "policy": "strict",
+      "rows": 1000000,
+      "entities": 250000,
+      "accepted": 75000,
+      "quarantined": 175000,
+      "seconds": 9.269908000016585,
+      "peak_bytes": 60665856,
+      "records_sha256": "51de60f473fe945d9c87409335f0226a975bba62f946c1b1f4bf798526c97e57",
+      "inputs": {
+        "ledger.csv": "716daf799bba751d285625d47c4e55020e715dbfc41b673e892a503d154e823b",
+        "portal.csv": "f31ebf6332198b1dc2987ba67ee99b5172264d62af52ecdccbcb91e9525e3bbb"
+      },
+      "accounted": 1000000,
+      "coverage": 0.3,
+      "errors": 0,
+      "error_rate": 0.0,
+      "eligible": 225000,
+      "missed": 150000,
+      "miss_rate": 0.6666666666666666,
+      "completeness": 1.0
+    },
+    {
+      "policy": "review",
+      "rows": 1000000,
+      "entities": 250000,
+      "accepted": 100000,
+      "quarantined": 150000,
+      "seconds": 9.769959300057963,
+      "peak_bytes": 60059648,
+      "records_sha256": "5f47b40d35aaec10a7ad166314d213cdab8f0b2af76c46ec1f8ccc6f70da2fd6",
+      "inputs": {
+        "ledger.csv": "716daf799bba751d285625d47c4e55020e715dbfc41b673e892a503d154e823b",
+        "portal.csv": "f31ebf6332198b1dc2987ba67ee99b5172264d62af52ecdccbcb91e9525e3bbb"
+      },
+      "accounted": 1000000,
+      "coverage": 0.4,
+      "errors": 0,
+      "error_rate": 0.0,
+      "eligible": 225000,
+      "missed": 125000,
+      "miss_rate": 0.5555555555555556,
+      "completeness": 1.0
+    },
+    {
+      "policy": "latest",
+      "rows": 1000000,
+      "entities": 250000,
+      "accepted": 150000,
+      "quarantined": 100000,
+      "seconds": 11.538967699976638,
+      "peak_bytes": 60125184,
+      "records_sha256": "6fcb1132103636eb2f1e7449b6b4a305aebdddfee1ea652777e29f495add24ea",
+      "inputs": {
+        "ledger.csv": "716daf799bba751d285625d47c4e55020e715dbfc41b673e892a503d154e823b",
+        "portal.csv": "f31ebf6332198b1dc2987ba67ee99b5172264d62af52ecdccbcb91e9525e3bbb"
+      },
+      "accounted": 1000000,
+      "coverage": 0.6,
+      "errors": 50000,
+      "error_rate": 0.3333333333333333,
+      "eligible": 225000,
+      "missed": 125000,
+      "miss_rate": 0.5555555555555556,
+      "completeness": 1.0
+    }
+  ],
+  "reversed_decisions_checked": 300
+}
