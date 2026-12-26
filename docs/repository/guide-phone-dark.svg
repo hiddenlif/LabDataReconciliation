@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="448" viewBox="0 0 640 448" role="img" aria-label="Of 18 synthetic source rows, 4 were selected, 12 quarantined, 1 duplicated and 1 superseded.">
+<title>Of 18 synthetic source rows, 4 were selected, 12 quarantined, 1 duplicated and 1 superseded.</title>
+<rect x="0" y="0" width="640" height="448" rx="0" fill="#101D2C"/>
+<text x="26" y="49" text-anchor="start" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="1" font-size="27" fill="#b6b3d2">SYNTHETIC EXPORT</text>
+<path d="M26 70L614 70" stroke="#384B5D" stroke-width="1" fill="none"/>
+<text x="26" y="119" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" letter-spacing="0" font-size="32" fill="#F3F4F8">Selected</text>
+<text x="614" y="119" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0" font-size="32" fill="#F3F4F8">4</text>
+<rect x="26" y="135" width="588" height="18" rx="2" fill="#384B5D"/>
+<rect x="26" y="135" width="130.67" height="18" rx="2" fill="#b6b3d2"/>
+<text x="26" y="208" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" letter-spacing="0" font-size="32" fill="#F3F4F8">Quarantined</text>
+<text x="614" y="208" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0" font-size="32" fill="#F3F4F8">12</text>
+<rect x="26" y="224" width="588" height="18" rx="2" fill="#384B5D"/>
+<rect x="26" y="224" width="392.0" height="18" rx="2" fill="#b6b3d2"/>
+<text x="26" y="297" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" letter-spacing="0" font-size="32" fill="#F3F4F8">Exact duplicate</text>
+<text x="614" y="297" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0" font-size="32" fill="#F3F4F8">1</text>
+<rect x="26" y="313" width="588" height="18" rx="2" fill="#384B5D"/>
+<rect x="26" y="313" width="32.67" height="18" rx="2" fill="#b6b3d2"/>
+<text x="26" y="386" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" letter-spacing="0" font-size="32" fill="#F3F4F8">Superseded</text>
+<text x="614" y="386" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0" font-size="32" fill="#F3F4F8">1</text>
+<rect x="26" y="402" width="588" height="18" rx="2" fill="#384B5D"/>
+<rect x="26" y="402" width="32.67" height="18" rx="2" fill="#b6b3d2"/>
+</svg>

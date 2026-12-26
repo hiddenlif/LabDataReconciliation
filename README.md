@@ -1,12 +1,26 @@
-# Scientific Analysis: Laboratory Data Reconciliation
+<h1>
+<picture>
+  <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="docs/repository/cover-phone-dark.svg">
+  <source media="(max-width: 560px)" srcset="docs/repository/cover-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/repository/cover-dark.svg">
+  <img src="docs/repository/cover.svg" width="100%" alt="Scientific Analysis: Laboratory Data Reconciliation. Schematic. Two ledger columns start at different heights and line up at one shared record. A circle marks the mismatch between the tallies.">
+</picture>
+</h1>
 
-Reconcile conflicting laboratory exports without silently reviving obsolete measurements.
+<p align="center"><a href="#results"><b>Results</b></a> · <a href="#run-it"><b>Run</b></a> · <a href="data/"><b>Data</b></a> · <a href="#interpretation-limits"><b>Limits</b></a></p>
 
-**Question:** Which measurement is defensible when duplicates, revisions, units and metadata disagree?
+**Which result should survive a correction?** This example reconciles conflicting laboratory records while keeping a trace of every source row.
 
-**Data:** The 18-row laboratory export, sample metadata and independently hand-authored golden output are entirely synthetic.
+<picture>
+  <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="docs/repository/guide-phone-dark.svg">
+  <source media="(max-width: 560px)" srcset="docs/repository/guide-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/repository/guide-dark.svg">
+  <img src="docs/repository/guide.svg" width="100%" alt="Of 18 synthetic source rows, 4 were selected, 12 quarantined, 1 duplicated and 1 superseded.">
+</picture>
 
-![Analysis preview](reports/reference/reconciliation.png)
+The export, sample metadata and independently prepared reference output are synthetic.
+
+![Reconciliation report for the synthetic export](reports/reference/reconciliation.png)
 
 ## Analysis
 
@@ -25,7 +39,7 @@ Reconcile conflicting laboratory exports without silently reviving obsolete meas
 | Canonical | 0.9125 | The four selected rows, one per sample |
 | Naive approved-row | 0.92267 | Approved rows before reconciliation, with a different population and record weights |
 
-The two means differ in both inclusion and weighting, so the gap is not a general estimate of bias. Every value is synthetic, and the decisions follow this repository's example policy, not a laboratory SOP.
+The two means differ in both inclusion and weighting, so the gap is not a general estimate of bias. The decisions follow an example policy for synthetic records. The policy has no standing as a laboratory procedure.
 
 ### Audit trace
 
