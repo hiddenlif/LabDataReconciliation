@@ -1,4 +1,7 @@
 <h1>
+
+**Live interactive report:** https://hiddenlif.github.io/LabDataReconciliation/
+
 <picture>
   <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="docs/repository/cover-phone-dark.svg">
   <source media="(max-width: 560px)" srcset="docs/repository/cover-phone.svg">
