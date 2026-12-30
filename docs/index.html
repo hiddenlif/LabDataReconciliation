@@ -149,6 +149,7 @@
           <button class="action-btn" id="mix-export">Download CSV</button>
         </div>
       </div>
+      <div id="mix-svg-wrap" style="margin-bottom:1.1rem; overflow-x:auto;"></div>
       <div class="table-wrap" id="mix-wrap"></div>
     </div>
   </section>
@@ -217,9 +218,42 @@ const MIXES = [
   ["Disputes", "Latest", "8,413 [82.7-86.1%]", "2,269 [25.33-29.39%]", "2,807 / 8,951 [29.28-33.71%]"],
 ];
 
+const MIX_NUMS = [
+  { mix: "Routine", policy: "Strict", ok: 9409, err: 0, miss: 388 },
+  { mix: "Routine", policy: "Review", ok: 9609, err: 0, miss: 188 },
+  { mix: "Routine", policy: "Latest", ok: 9655, err: 49, miss: 142 },
+  { mix: "Backlog", policy: "Strict", ok: 5496, err: 0, miss: 3997 },
+  { mix: "Backlog", policy: "Review", ok: 8459, err: 0, miss: 1034 },
+  { mix: "Backlog", policy: "Latest", ok: 8723, err: 246, miss: 770 },
+  { mix: "Disputes", policy: "Strict", ok: 3428, err: 0, miss: 5523 },
+  { mix: "Disputes", policy: "Review", ok: 3941, err: 0, miss: 5010 },
+  { mix: "Disputes", policy: "Latest", ok: 6144, err: 2269, miss: 2807 },
+];
+
 let mFilter = "all";
 function renderMix() {
   const rows = MIXES.filter(r => mFilter === "all" || r[0] === mFilter);
+  const nums = MIX_NUMS.filter(r => mFilter === "all" || r.mix === mFilter);
+  const rowH = 28, padL = 135, padR = 24, padT = 26, W = 860, barW = W - padL - padR;
+  const H = padT + nums.length * rowH + 14;
+  const bars = nums.map((d, i) => {
+    const y = padT + i * rowH;
+    const wOk = (d.ok / 10000) * barW, wErr = (d.err / 10000) * barW, wMiss = (d.miss / 10000) * barW;
+    return `
+      <text x="8" y="${y + 15}" font-family="IBM Plex Mono" font-size="10.5" fill="#232923">${d.mix} · ${d.policy}</text>
+      <rect x="${padL}" y="${y + 4}" width="${wOk.toFixed(1)}" height="14" fill="#145D50"/>
+      <rect x="${(padL + wOk).toFixed(1)}" y="${y + 4}" width="${wErr.toFixed(1)}" height="14" fill="#A13329"/>
+      <rect x="${(padL + wOk + wErr).toFixed(1)}" y="${y + 4}" width="${wMiss.toFixed(1)}" height="14" fill="#D6CFC0"/>
+    `;
+  }).join("");
+  document.getElementById("mix-svg-wrap").innerHTML = `
+    <svg viewBox="0 0 ${W} ${H}" style="width:100%; min-width:560px; height:auto; background:#FFFDF8; border:1px solid #D6CFC0;">
+      <text x="${padL}" y="15" font-family="IBM Plex Mono" font-size="10" fill="#145D50">Green: Correct releases</text>
+      <text x="${padL+165}" y="15" font-family="IBM Plex Mono" font-size="10" fill="#A13329">Red: Wrong releases (errors)</text>
+      <text x="${padL+365}" y="15" font-family="IBM Plex Mono" font-size="10" fill="#586157">Gray: Missed eligible</text>
+      ${bars}
+    </svg>
+  `;
   document.getElementById("mix-wrap").innerHTML = `
     <table class="data-table">
       <thead><tr><th>Mix</th><th>Policy</th><th class="num">Accepted [coverage]</th><th class="num">Wrong [release error]</th><th class="num">Missed / eligible [miss %]</th></tr></thead>
